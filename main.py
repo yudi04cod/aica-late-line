@@ -7,6 +7,8 @@ Writes one deterministic line (max 160 characters) to
 import os
 import sys
 
+# Deterministic by design: no randomness, no network, no clock reads.
+
 LINE = "I'm not late. I arrived exactly when my confidence in the directions ran out — three wrong turns and one very confident U-turn ago."
 MAX_CHARS = 160
 
